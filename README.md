@@ -15,9 +15,12 @@ Boolean Functions
 <img width="575" height="65" alt="image" src="https://github.com/user-attachments/assets/04c2d90c-0b6b-4b35-b603-d0e10e1e4f00" />
 
 ## Design / RTL Program
+<img width="1920" height="1080" alt="EXP 4 MUX2TO1 V" src="https://github.com/user-attachments/assets/16f41f6a-7f21-4937-b69a-102cada11205" />
+
 
 
 ## **Testbench Program
+<img width="1920" height="1080" alt="EXP 4 TB4 V" src="https://github.com/user-attachments/assets/3eef6f0e-d0b0-4fa0-bedd-07240a3f25b0" />
 
 
 
@@ -84,6 +87,7 @@ The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## Output
+<img width="1920" height="1080" alt="EXP 4 WAVE" src="https://github.com/user-attachments/assets/dce6f210-32e7-4c5e-8604-9cfe77e130fa" />
 
 
 ## Viva-Voce Questions
