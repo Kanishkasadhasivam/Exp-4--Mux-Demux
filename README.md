@@ -113,6 +113,7 @@ o	Y1
 •	Verify that Y0 = D and Y1 = 0 whenever S = 0, and Y1 = D and Y0 = 0 whenever S = 1.
 •	Confirm that Y0 and Y1 are never both high at the same time, since only one output is active per select value.
 The waveform should agree with the truth table.
+<img width="740" height="270" alt="DVE 4" src="https://github.com/user-attachments/assets/1043ae43-1377-4847-b5eb-b4246b243fb5" />
 
 
 ## Expected Result
