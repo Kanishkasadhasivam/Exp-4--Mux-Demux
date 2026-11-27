@@ -15,12 +15,49 @@ Boolean Functions
 <img width="575" height="65" alt="image" src="https://github.com/user-attachments/assets/04c2d90c-0b6b-4b35-b603-d0e10e1e4f00" />
 
 ## Design / RTL Program
-<img width="1920" height="1080" alt="EXP 4 MUX2TO1 V" src="https://github.com/user-attachments/assets/16f41f6a-7f21-4937-b69a-102cada11205" />
+
+    module mux2to1 (
+    input  wire A,      // input line 0
+    input  wire B,      // input line 1
+    input  wire S,      // select line
+    output wire Y       // output
+    );
+    assign Y = (~S & A) | (S & B);
+    endmodule
+ 
+    module demux1to2 (
+    input  wire D,      // data input
+    input  wire S,      // select line
+    output wire Y0,     // output line 0
+    output wire Y1      // output line 1 
+    );
+    assign Y0 = (~S) & D;
+    assign Y1 = S & D;
+    endmodule
+
 
 
 
 ## **Testbench Program
-<img width="1920" height="1080" alt="EXP 4 TB4 V" src="https://github.com/user-attachments/assets/3eef6f0e-d0b0-4fa0-bedd-07240a3f25b0" />
+
+    module mux2to1 (
+    input  wire A,      // input line 0
+    input  wire B,      // input line 1
+    input  wire S,      // select line
+    output wire Y       // output
+    );
+    assign Y = (~S & A) | (S & B);
+    endmodule
+ 
+    module demux1to2 (
+    input  wire D,      // data input
+    input  wire S,      // select line
+    output wire Y0,     // output line 0
+    output wire Y1      // output line 1
+    );
+    assign Y0 = (~S) & D;
+    assign Y1 = S & D;
+    endmodule
 
 
 
@@ -76,6 +113,7 @@ o	Y1
 •	Verify that Y0 = D and Y1 = 0 whenever S = 0, and Y1 = D and Y0 = 0 whenever S = 1.
 •	Confirm that Y0 and Y1 are never both high at the same time, since only one output is active per select value.
 The waveform should agree with the truth table.
+
 
 ## Expected Result
 
